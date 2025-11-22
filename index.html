@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in - Creative Video Editing & Marketing</title>
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Ionicons for Icons -->
+  <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
+  <!-- AOS Library for Scroll Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+  <!-- EmailJS -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function(){
+        emailjs.init({
+          publicKey: "PHoUme2S2UVEz7CPZ",
+        });
+    })();
+  </script>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader">
+      <div class="loader-circle"></div>
+      <p>Loading Editkaro.in</p>
+    </div>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <nav>
+      <a href="index.html" class="logo-container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLa2gUH_7BYJ3YjNYU9A4Eibayd-OG5pupmw&s" alt="Editkaro.in Logo" class="logo" />
+        <span class="logo-text">Editkaro.in</span>
+      </a>
+      <div class="nav-links">
+        <ul>
+          <li><a href="#home" class="under">Home</a></li>
+          <li><a href="#about" class="under">About</a></li>
+          <li><a href="#services" class="under">Services</a></li>
+          <li><a href="#portfolio" class="under">Video Gallery</a></li>
+          <li><a href="#testimonials" class="under">Testimonials</a></li>
+          <li><a href="#contact" class="under">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn">Get in Touch</a>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <div class="close-menu">
+      <span>&times;</span>
+    </div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Video Gallery</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="mobile-social">
+      <a href="https://www.facebook.com/"><ion-icon name="logo-facebook"></ion-icon></a>
+      <a href="https://www.linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a>
+      <a href="https://www.youtube.com/"><ion-icon name="logo-youtube"></ion-icon></a>
+      <a href="https://www.instagram.com/"><ion-icon name="logo-instagram"></ion-icon></a>
+      <a href="https://x.com/i/flow/login"><ion-icon name="logo-twitter"></ion-icon></a>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top">
+    <ion-icon name="chevron-up"></ion-icon>
+  </button>
+
+  <div id="container" class="scroll-item">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-background">
+        <div class="hero-overlay"></div>
+        <div class="floating-elements">
+          <div class="floating-element el1"></div>
+          <div class="floating-element el2"></div>
+          <div class="floating-element el3"></div>
+        </div>
+      </div>
+      <div class="content" data-aos="fade-right" data-aos-duration="1000">
+        <span class="title">Social Media Marketing & Video Editing Agency</span>
+        <h1>Welcome to <span>Editkaro.in</span></h1>
+        <p>
+          We craft visually stunning and engaging videos tailored to elevate your brand and captivate your audience.
+        </p>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn primary">View Our Work</a>
+          <a href="#contact" class="btn secondary">Get Started</a>
+        </div>
+      </div>
+
+      <div class="contact-info" id="side" data-aos="fade-left" data-aos-duration="1000">
+        <h3>Get in Touch</h3>
+        <p><ion-icon name="mail"></ion-icon> Email: &nbsp; <a href="mailto:contact@editkaro.in">contact@editkaro.in</a></p>
+        <p><ion-icon name="call"></ion-icon> Phone:  &nbsp; <a href="https://wa.me/7287926892"> What's app</a></p>
+        <div class="social-media">
+          <a href="https://www.facebook.com/"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="https://www.linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a>
+          <a href="https://www.youtube.com/"><ion-icon name="logo-youtube"></ion-icon></a>
+          <a href="https://www.instagram.com/"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="https://x.com/i/flow/login"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="stats-container">
+        <div class="stat" data-aos="fade-up" data-aos-delay="100">
+          <h3>150+</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="200">
+          <h3>50+</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="300">
+          <h3>3+</h3>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="400">
+          <h3>24/7</h3>
+          <p>Customer Support</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="section-header" data-aos="fade-up">
+        <h2>About Us</h2>
+        <p>Learn more about our creative journey</p>
+      </div>
+      <div class="about-container">
+        <div class="about-image" data-aos="fade-right">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLa2gUH_7BYJ3YjNYU9A4Eibayd-OG5pupmw&s" alt="About Editkaro.in">
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <p>
+            At <strong>Editkaro.in</strong>, we specialize in creating compelling video content that resonates with your target audience. 
+            Our expertise spans across various domains, including short-form and long-form videos, gaming content, football edits, 
+            eCommerce advertisements, documentary-style productions, color grading, anime videos, and more.
+          </p>
+          <p>
+            Our mission is to transform your ideas into visually captivating stories that drive engagement and foster brand loyalty. 
+            Partner with us to elevate your digital presence and achieve your marketing goals.
+          </p>
+          <div class="skills">
+            <div class="skill">
+              <span>Video Editing</span>
+            </div>
+            <div class="skill">
+              <span>Color Grading</span>
+            </div>
+            <div class="skill">
+              <span>Social Media Marketing</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn primary">Get Started or Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Our Services</h2>
+        <p>Comprehensive solutions for your video needs</p>
+      </div>
+      <div class="services-container">
+        <div class="service" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">
+            <ion-icon name="videocam"></ion-icon>
+          </div>
+          <h3>Video Editing</h3>
+          <p>Professional editing for short-form, long-form, gaming, and more.</p>
+          <a href="#contact" class="service-link">Learn More <ion-icon name="arrow-forward"></ion-icon></a>
+        </div>
+        <div class="service" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon">
+            <ion-icon name="people"></ion-icon>
+          </div>
+          <h3>Social Media Marketing</h3>
+          <p>Boost your online presence with targeted social media strategies.</p>
+          <a href="#contact" class="service-link">Learn More <ion-icon name="arrow-forward"></ion-icon></a>
+        </div>
+        <div class="service" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon">
+            <ion-icon name="color-palette"></ion-icon>
+          </div>
+          <h3>Color Grading</h3>
+          <p>Enhance your videos with expert color grading techniques.</p>
+          <a href="#contact" class="service-link">Learn More <ion-icon name="arrow-forward"></ion-icon></a>
+        </div>
+        <div class="service" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon">
+            <ion-icon name="analytics"></ion-icon>
+          </div>
+          <h3>Analytics & Reporting</h3>
+          <p>Track your performance with detailed analytics and reports.</p>
+          <a href="#contact" class="service-link">Learn More <ion-icon name="arrow-forward"></ion-icon></a>
+        </div>
+        <div class="service" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-icon">
+            <ion-icon name="film"></ion-icon>
+          </div>
+          <h3>Motion Graphics</h3>
+          <p>Create engaging animated content for your brand.</p>
+          <a href="#contact" class="service-link">Learn More <ion-icon name="arrow-forward"></ion-icon></a>
+        </div>
+        <div class="service" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-icon">
+            <ion-icon name="megaphone"></ion-icon>
+          </div>
+          <h3>Content Strategy</h3>
+          <p>Develop effective content strategies to grow your audience.</p>
+          <a href="#contact" class="service-link">Learn More <ion-icon name="arrow-forward"></ion-icon></a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Our Video Gallery</h2>
+        <p>Explore our diverse range of video projects</p>
+      </div>
+      <div class="filter-buttons" data-aos="fade-up">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="short">Short-Form</button>
+        <button class="filter-btn" data-category="long">Long-Form</button>
+        <button class="filter-btn" data-category="gaming">Gaming</button>
+        <button class="filter-btn" data-category="football">Football Edits</button>
+        <button class="filter-btn" data-category="ecommerce">eCommerce Ads</button>
+        <button class="filter-btn" data-category="documentary">Documentary Style</button>
+        <button class="filter-btn" data-category="color">Color Grading</button>
+        <button class="filter-btn" data-category="anime">Anime Videos</button>
+        <button class="filter-btn" data-category="ads">Ads</button>
+      </div>
+      <div class="portfolio-container">
+        <!-- Short-Form Video 1 -->
+        <div class="portfolio-item" data-category="short" data-aos="zoom-in">
+          <img src="https://www.affiversemedia.com/wp-content/uploads/2024/06/shortform-video.webp" alt="Short-Form Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/124ojD_Mb47nT47jREAGuT4B97F-6DUGK/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Short-Form Video</h3>
+            <p>Social Media Content</p>
+          </div>
+        </div>
+
+        <!-- Long-Form Video -->
+        <div class="portfolio-item" data-category="long" data-aos="zoom-in" data-aos-delay="100">
+          <img src="https://i.ytimg.com/vi/9gVUYZbGdOs/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC9jWp3gqsL6_mZGYdDJ4Lh8sJFUQ" alt="Long-Form Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/1gUIJWzf8vRuWZqXuNnxqjK_x7oaFYNdP/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Long-Form Video</h3>
+            <p>Documentary Style</p>
+          </div>
+        </div>
+
+        <!-- Gaming Video -->
+        <div class="portfolio-item" data-category="gaming" data-aos="zoom-in" data-aos-delay="200">
+          <img src="https://www.mr-tronic.com/cdn/shop/articles/img-4FiESKeZrEzX3XBN2ZfyrZhU_1024x1024.png?v=1712294677" alt="Gaming Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/13YxW_9aOEQVwZckVR8LZRPK6xAWsxUYe/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Gaming Video</h3>
+            <p>Gameplay Highlights</p>
+          </div>
+        </div>
+
+        <!-- Football Edit -->
+        <div class="portfolio-item" data-category="football" data-aos="zoom-in" data-aos-delay="300">
+          <img src="https://imgcdn.stablediffusionweb.com/2024/3/30/a81384d3-1bb8-4645-89ee-7aa463bcc059.jpg" alt="Football Edit">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/1LeB1BTVDXUlNPAztEoX7vUFHLITPE8Wy/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Football Edit</h3>
+            <p>Sports Highlights</p>
+          </div>
+        </div>
+
+        <!-- eCommerce Ad -->
+        <div class="portfolio-item" data-category="ecommerce" data-aos="zoom-in" data-aos-delay="400">
+          <img src="https://img.freepik.com/premium-photo/digital-marketing-campaign-kit_1148167-96937.jpg" alt="eCommerce Ad">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/1WvF0RNkmXyJDmDYicLShM1EJ_hrAvQ0m/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>eCommerce Ad</h3>
+            <p>Product Promotion</p>
+          </div>
+        </div>
+
+        <!-- Documentary Style -->
+        <div class="portfolio-item" data-category="documentary" data-aos="zoom-in" data-aos-delay="500">
+          <img src="https://files.cdn-files-a.com/uploads/8085570/normal_66526250e26d6.png" alt="Documentary Style Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/1Us9oO28sjfLtelPR5ZZ_GL9KlhESFeD6/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Documentary Style</h3>
+            <p>Storytelling</p>
+          </div>
+        </div>
+
+        <!-- Color Grading Video -->
+        <div class="portfolio-item" data-category="color" data-aos="zoom-in" data-aos-delay="600">
+          <img src="https://image.cdn2.seaart.ai/static/7e04ef0c2c87ba4be14951fb030be080/1708464132110/045d608fc517497bb67954d73fe04580.jpeg" alt="Color Grading Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/1Z44prGPhxNrI-EAnlAIjYPBaCcKsl-70/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Color Grading Video</h3>
+            <p>Visual Enhancement</p>
+          </div>
+        </div>
+
+        <!-- Anime Video -->
+        <div class="portfolio-item" data-category="anime" data-aos="zoom-in" data-aos-delay="700">
+          <img src="https://static.tumblr.com/5d05d1681d55b0b461243f7d36205283/cnzzlvf/BZ7pg1t2l/tumblr_static_tumblr_static_4vr8k1xobpus8040kw8socw8w_focused_v3.png" alt="Anime Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/12DKvqdCPlauiWfQxAFlfANfOa19iT4Cn/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Anime Video</h3>
+            <p>Animation Edit</p>
+          </div>
+        </div>
+
+        <!-- Ad Video -->
+        <div class="portfolio-item" data-category="ads" data-aos="zoom-in" data-aos-delay="800">
+          <img src="https://bs-uploads.toptal.io/blackfish-uploads/components/blog_post_page/8251604/cover_image/regular_1708x683/Untitled-b91bdf8e478c7dbafa86afd20f3b519a.png" alt="Ad Video">
+          <div class="overlay">
+            <a href="https://drive.google.com/file/d/1J56RJ4AZaT7PpqsSmj6JZH1vhSkeH60r/preview">
+              <ion-icon name="play" class="play-icon"></ion-icon>
+            </a>
+            <div class="portfolio-actions">
+              <button class="action-btn like-btn"><ion-icon name="heart"></ion-icon></button>
+              <button class="action-btn share-btn"><ion-icon name="share-social"></ion-icon></button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Ad Video</h3>
+            <p>Marketing Advertisement</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Client Testimonials</h2>
+        <p>What our clients say about our work</p>
+      </div>
+      <div class="testimonials-container">
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-content">
+            <p>"Editkaro.in transformed our brand's video content. Their attention to detail and creative approach helped us engage our audience like never before."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+            <div>
+              <h4>Rajesh Kumar</h4>
+              <p>Marketing Director, TechSolutions</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-content">
+            <p>"The team at Editkaro.in delivered exceptional video edits that perfectly captured our brand's essence. Highly recommended for any video editing needs."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+            <div>
+              <h4>Priya Sharma</h4>
+              <p>Content Creator</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="300">
+          <div class="testimonial-content">
+            <p>"Working with Editkaro.in was a game-changer for our social media presence. Their video content consistently performs well and drives engagement."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Client">
+            <div>
+              <h4>Anil Patel</h4>
+              <p>CEO, FashionHub</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Contact Us</h2>
+        <p>Get in touch to discuss your project</p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Get in Touch</h3>
+          <p><ion-icon name="mail"></ion-icon> Email: &nbsp; <a href="mailto:contact@editkaro.in">contact@editkaro.in</a></p>
+          <p><ion-icon name="call"></ion-icon> Phone:  &nbsp; <a href="https://wa.me/7287926892"> What's app</a></p>
+          <p><ion-icon name="pin"></ion-icon> Address:&nbsp;<a href="#">Andhra Pradesh, India</a></p>
+          <div class="social-media">
+            <a href="https://www.facebook.com/"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="https://www.linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a>
+            <a href="https://www.youtube.com/"><ion-icon name="logo-youtube"></ion-icon></a>
+            <a href="https://www.instagram.com/"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="https://x.com/i/flow/login"><ion-icon name="logo-twitter"></ion-icon></a>
+          </div>
+        </div>
+        <div class="contact-form" data-aos="fade-left">
+          <form id="contact-form" action="#" method="POST">
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input type="email" name="email" placeholder="Your Email" required />
+              <input type="text" name="subject" placeholder="Subject" required />
+              <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Find answers to common questions</p>
+      </div>
+      <div class="faq-container">
+        <div class="faq-item" data-aos="fade-up">
+          <div class="faq-question">
+            <h3>How long does video editing take?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>The timeline depends on the complexity and length of the video. Simple edits may take 1-2 days, while complex projects with multiple revisions can take up to a week.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up">
+          <div class="faq-question">
+            <h3>Do you offer revisions?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, we offer up to 3 rounds of revisions for all projects to ensure you're completely satisfied with the final product.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up">
+          <div class="faq-question">
+            <h3>What file formats do you work with?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>We work with all major video formats including MP4, MOV, AVI, and more. We can also deliver in any format required for your specific platform.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-aos="fade-up">
+          <div class="faq-question">
+            <h3>Can you help with video strategy?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely! We offer comprehensive video strategy services to help you plan content that resonates with your target audience and achieves your business goals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="cta-container" data-aos="zoom-in">
+        <h2>Ready to Elevate Your Video Content?</h2>
+        <p>Let's work together to create stunning videos that captivate your audience</p>
+        <a href="#contact" class="btn primary">Start Your Project</a>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer0">
+          <div class="logo-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLa2gUH_7BYJ3YjNYU9A4Eibayd-OG5pupmw&s" alt="Editkaro.in Logo" class="logo" />
+            <span class="logo-text">Editkaro.in</span>
+          </div>
+          <p>Creating compelling video content that drives engagement and builds brands.</p>
+        </div>
+        <div class="footer1">
+          <h3>Connect with us</h3>
+          <div class="social-media">
+            <a href="https://www.facebook.com/"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="https://www.linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a>
+            <a href="https://www.youtube.com/"><ion-icon name="logo-youtube"></ion-icon></a>
+            <a href="https://www.instagram.com/"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="https://x.com/i/flow/login"><ion-icon name="logo-twitter"></ion-icon></a>
+          </div>
+        </div>
+        <div class="footer2">
+          <div class="product">
+            <div class="heading">Products</div>
+            <div class="div">Video Editing</div>
+            <div class="div">Social Media Marketing</div>
+            <div class="div">Color Grading</div>
+            <div class="div">Content Strategy</div>
+          </div>
+        
+          <div class="company">
+            <div class="heading">Company</div>
+            <div class="div">About Us</div>
+            <div class="div">Careers</div>
+            <div class="div">Portfolio</div>
+            <div class="div">Contact</div>
+          </div>
+          <div class="get-help">
+            <div class="heading">Get Help</div>
+            <div class="div">Help Center</div>
+            <div class="div">Privacy Policy</div>
+            <div class="div">Terms</div>
+            <div class="div">Support</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer3">Copyright © <span>Editkaro.in</span> 2025</div>
+    </footer>
+
+    <!-- Modal for Video Preview -->
+    <div id="video-modal" class="modal">
+      <span class="close-modal">&times;</span>
+      <iframe id="modal-video" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+  </div>
+  
+  <!-- Ionicons Script -->
+  <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+  <!-- AOS Library for Scroll Animations -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- JavaScript Link -->
+  <script src="script.js"></script>
+</body>
+</html>
